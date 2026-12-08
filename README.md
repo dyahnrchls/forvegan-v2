@@ -15,7 +15,7 @@ A rebuild of my bachelor's thesis app, [ForVegan](https://github.com/dyahnrchls/
    - the exact name, in Indonesian or English
    - a close name, to forgive OCR typos (`gelatln` → `gelatin`)
    - a known name inside a longer phrase (`pengemulsi lesitin kedelai` → `lesitin kedelai`)
-5. **Guess:** Claude classifies what's left. These are always marked **AI guess**, and stored apart from the dataset.
+5. **Guess:** Gemini classifies what's left. These are always marked **AI guess**, and stored apart from the dataset.
 
 | Verdict | When |
 | --- | --- |
@@ -35,7 +35,7 @@ The full dataset is searchable at `/ingredients`.
 
 ## Tech stack
 
-Next.js (App Router), TypeScript, Tailwind CSS, Supabase (PostgreSQL), Tesseract.js, Claude API, Vitest
+Next.js (App Router), TypeScript, Tailwind CSS, Supabase (PostgreSQL), Tesseract.js, Gemini API, Vitest
 
 ## Run it locally
 
@@ -52,7 +52,7 @@ It works without any accounts: ingredients come from `data/ingredients.csv`, and
 2. Copy `.env.example` to `.env.local` and fill it in.
 3. Import the dataset with `npm run db:import`. Run it again after changing the CSV: the table is made to match the file, so rows that aren't in it are deleted.
 
-The service role key and the Claude API key are used on the server only. Set a spend limit on the Claude account before sharing the site.
+The service role key and the Gemini API key are used on the server only. The Gemini free tier is enough: leave billing off for that project and it can't cost anything. On the free tier, Google may use the ingredient names it's sent to improve its products.
 
 ### Checks
 
