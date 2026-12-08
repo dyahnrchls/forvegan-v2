@@ -1,0 +1,989 @@
+id,name,category,english,note
+1,1 mineral,vegan,Mineral 1,
+2,"1,2-propanadiol",vegan,"1,2-Propanediol (propylene glycol)",
+3,3 mineral,vegan,Mineral 3,
+4,4 mineral,vegan,Mineral 4,
+5,5 mineral,vegan,Mineral 5,
+6,abon haruwan,not_vegan,Haruan fish floss,Made from fish
+7,abon ikan,not_vegan,Fish floss,Made from fish
+8,acar ketimun,vegan,Pickled cucumber,
+9,acesulfame kalium,vegan,Acesulfame potassium,
+10,adrenalin,not_vegan,Adrenaline,From animal glands
+11,agar,vegan,Agar,
+12,agar bubuk,vegan,Agar powder,
+13,agen anti penggumpalan,vegan,Anti-caking agent,
+14,agen anticaking,vegan,Anti-caking agent,
+15,agen antimikroba,vegan,Antimicrobial agent,
+16,agen berbusa,not_vegan,Foaming agent,Can be from animal protein
+17,agen denda,not_vegan,Fining agent,"Often from fish, egg or gelatin"
+18,agen klarifikasi,not_vegan,Clarifying agent,"Often from fish, egg or gelatin"
+19,agen pencambuk,not_vegan,Whipping agent,Often from egg or milk
+20,agen pengencang,vegan,Firming agent,
+21,agen pengeringan,not_vegan,Drying agent,Can be animal-derived
+22,agen penghilang busa,vegan,Antifoaming agent,
+23,agen pengkelat,vegan,Chelating agent,
+24,agen penyelesaian permukaan,not_vegan,Surface-finishing (glazing) agent,Can be shellac or beeswax
+25,agen pereduksi,vegan,Reducing agent,
+26,agen ragi,vegan,Leavening agent,
+27,air,vegan,Water,
+28,air dadih,not_vegan,Whey (liquid),From milk
+29,air kelapa,vegan,Coconut water,
+30,alami,both,Natural (unspecified),Source not stated
+31,alanin,not_vegan,Alanine,Can be animal-derived
+32,albumen,not_vegan,Albumen,From egg white
+33,albumin,not_vegan,Albumin,From egg or blood
+34,alfa tokoferol,vegan,Alpha-tocopherol (vitamin E),
+35,alga merah,vegan,Red algae,
+36,algin,vegan,Algin,
+37,alginat,vegan,Alginate,
+38,alkohol,not_vegan,Alcohol,Can be processed with animal products
+39,alkohol alifatik,not_vegan,Aliphatic alcohol,Can be animal-derived
+40,allantoin,not_vegan,Allantoin,Can be from animal urine
+41,almond,vegan,Almond,
+42,alpukat,vegan,Avocado,
+43,ambar,not_vegan,Ambergris,From whales
+44,amilase,vegan,Amylase,
+45,ampas kacang hijau,vegan,Mung bean pulp,
+46,ampas tahu,vegan,Tofu pulp (okara),
+47,anggur,not_vegan,Wine / grapes,Wine can be fined with animal products
+48,anggur beras,vegan,Rice wine,
+49,angsa,not_vegan,Goose,Meat
+50,annatto,vegan,Annatto,
+51,anti kempal,vegan,Anti-caking agent,
+52,antikempal,vegan,Anti-caking agent,
+53,antikempal silikon dioksida,vegan,Anti-caking agent silicon dioxide,
+54,antioksidan,vegan,Antioxidant,
+55,antioksidan (tbhq),vegan,Antioxidant (TBHQ),
+56,antioksidan (vitamin c),vegan,Antioxidant (vitamin C),
+57,antioksidan alfa tokoferol,vegan,Antioxidant alpha-tocopherol,
+58,antioksidan asam askorbat,vegan,Antioxidant ascorbic acid,
+59,antioksidan askorbil palmitat,vegan,Antioxidant ascorbyl palmitate,
+60,antioksidan bht,vegan,Antioxidant BHT,
+61,antioksidan natrium eritorbat,vegan,Antioxidant sodium erythorbate,
+62,antioksidan tokoferol,vegan,Antioxidant tocopherol,
+63,antosianin,vegan,Anthocyanin,
+64,apel,vegan,Apple,
+65,apel murni,vegan,Pure apple,
+66,apem,vegan,Apem (rice cake),
+67,arab,vegan,Gum arabic,
+68,arang,vegan,Charcoal,
+69,arang aktif,vegan,Activated charcoal,
+70,arginin,not_vegan,Arginine,Can be animal-derived
+71,artifisial vanila,vegan,Artificial vanilla,
+72,asam adipat,not_vegan,Adipic acid,Can be animal-derived
+73,asam akrilik,vegan,Acrylic acid,
+74,asam alginat,vegan,Alginic acid,
+75,asam amino,not_vegan,Amino acids,Can be animal-derived
+76,"asam amino premiks (mengandung penguat rasa dinatrium inosinat, dinatrium guanilat)",not_vegan,"Amino acid premix (with flavour enhancers disodium inosinate, guanylate)",Can be animal-derived
+77,asam arakidonat,not_vegan,Arachidonic acid,Usually from animal fat
+78,asam asetat,vegan,Acetic acid,
+79,asam askorbat,vegan,Ascorbic acid,
+80,asam aspartat,not_vegan,Aspartic acid,Can be animal-derived
+81,asam butanoat,vegan,Butanoic acid,
+82,asam butirat,vegan,Butyric acid,
+83,asam eritorbat,vegan,Erythorbic acid,
+84,asam folat,vegan,Folic acid,
+85,asam fumarat,vegan,Fumaric acid,
+86,asam glutamat,not_vegan,Glutamic acid,Can be animal-derived
+87,asam heksadienoat,vegan,Hexadienoic (sorbic) acid,
+88,asam heksanedioat,not_vegan,Hexanedioic (adipic) acid,Can be animal-derived
+89,asam heksanoat,not_vegan,Hexanoic acid,Can be from animal fat
+90,asam hialuronat,not_vegan,Hyaluronic acid,Often from animal tissue
+91,asam hidroklorik,both,Hydrochloric acid,Can be either
+92,asam isoaskorbat,vegan,Isoascorbic acid,
+93,asam kaprat,not_vegan,Capric acid,Can be from animal fat
+94,asam kaprilat,not_vegan,Caprylic acid,Can be from animal fat
+95,asam kaproat,not_vegan,Caproic acid,Can be from animal fat
+96,asam laktat,vegan,Lactic acid,
+97,asam lemak,not_vegan,Fatty acids,Can be from animal fat
+98,asam linoleat,not_vegan,Linoleic acid,Can be from animal fat
+99,asam malat,vegan,Malic acid,
+100,asam maleat,vegan,Maleic acid,
+101,asam miristat,not_vegan,Myristic acid,Can be from animal fat
+102,asam n-oktadekanoat,not_vegan,Stearic acid (n-octadecanoic),Can be from animal fat
+103,asam n-tetradekanoat,not_vegan,Myristic acid (n-tetradecanoic),Can be from animal fat
+104,asam nikotinat,vegan,Nicotinic acid (niacin),
+105,asam nukleat,not_vegan,Nucleic acid,Can be animal-derived
+106,asam oleat,not_vegan,Oleic acid,Can be from animal fat
+107,asam palmitat,both,Palmitic acid,Plant or animal fat
+108,asam pantotenat,vegan,Pantothenic acid,
+109,asam propanoat,vegan,Propanoic acid,
+110,asam propionat,vegan,Propionic acid,
+111,asam ribonukleat,not_vegan,Ribonucleic acid,Can be animal-derived
+112,asam salisilat,vegan,Salicylic acid,
+113,asam sitrat,vegan,Citric acid,
+114,asam sorbat,vegan,Sorbic acid,
+115,asam stearat,not_vegan,Stearic acid,Can be from animal fat
+116,asam suksinat,vegan,Succinic acid,
+117,asam tartarat,vegan,Tartaric acid,
+118,asam urat,not_vegan,Uric acid,From animal urine
+119,asesulfam,both,Acesulfame,Can be either
+120,asesulfam k,vegan,Acesulfame K,
+121,asesulfam-k,vegan,Acesulfame-K,
+122,askorbil palmitat,vegan,Ascorbyl palmitate,
+123,aspartam,vegan,Aspartame,
+124,b-12,vegan,Vitamin B12,
+125,babi,not_vegan,Pork,Meat
+126,bahan alegan kacang tanah,vegan,Peanut allergen,
+127,bahan alergen kacang tanah,vegan,Peanut allergen,
+128,bahan pengawet,not_vegan,Preservative,Can be animal-derived
+129,"bahan penolong (enzim protease, enzim papain)",both,"Processing aid (protease, papain enzymes)",Enzymes can be animal-derived
+130,baking soda,vegan,Baking soda,
+131,bakung,vegan,Lily,
+132,baligo,vegan,Baligo (wax gourd),
+133,bantuan pemrosesan,not_vegan,Processing aid,Can be animal-derived
+134,bauksit,both,Bauxite,Can be either
+135,bawang bombay,vegan,Onion,
+136,bawang merah,vegan,Shallot,
+137,bawang putih,vegan,Garlic,
+138,bawang putih oleoresin,vegan,Garlic oleoresin,
+139,bayam,vegan,Spinach,
+140,bayam merah,vegan,Red spinach,
+141,bengkuang,vegan,Jicama,
+142,bentonit,vegan,Bentonite,
+143,benzoil peroksida,vegan,Benzoyl peroxide,
+144,beras,vegan,Rice,
+145,beras giling,vegan,Milled rice,
+146,beras hitam,vegan,Black rice,
+147,beras jagung kuning,vegan,Yellow corn rice,
+148,beras ketan hitam,vegan,Black glutinous rice,
+149,beras merah,vegan,Red rice,
+150,beras merah organik,vegan,Organic red rice,
+151,beri hitam kering,vegan,Dried blackberry,
+152,besi yang dikurangi,both,Reduced iron,Can be either
+153,beta-karoten,vegan,Beta-carotene,
+154,bha,vegan,BHA,
+155,bht,vegan,BHT,
+156,biji bunga matahari,vegan,Sunflower seeds,
+157,biji chia,vegan,Chia seeds,
+158,biji flax,vegan,Flax seeds,
+159,biji jambu monyet,vegan,Cashew seeds,
+160,biji labu,vegan,Pumpkin seeds,
+161,biji wijen,vegan,Sesame seeds,
+162,biotin,not_vegan,Biotin,Can be animal-derived
+163,biru berlian ci 42090,vegan,Brilliant blue CI 42090,
+164,biskuit,both,Biscuit,Can contain milk or egg
+165,bit,vegan,Beetroot,
+166,blakeslea trispora,vegan,Blakeslea trispora (beta-carotene source),
+167,bluberi kering,vegan,Dried blueberry,
+168,blueberry,vegan,Blueberry,
+169,brokoli,vegan,Broccoli,
+170,bromelain,vegan,Bromelain,
+171,buah,vegan,Fruit,
+172,buah blueberi,vegan,Blueberry fruit,
+173,buah kelor,vegan,Moringa fruit,
+174,buah melinjo,vegan,Melinjo fruit,
+175,buah merah,vegan,Red fruit (buah merah),
+176,buah nanas kering,vegan,Dried pineapple,
+177,buah pepaya kering,vegan,Dried papaya,
+178,buah stroberi,vegan,Strawberry,
+179,buah stroberi kering,vegan,Dried strawberry,
+180,bubuk bawang bombai,vegan,Onion powder,
+181,bubuk bawang bombay,vegan,Onion powder,
+182,bubuk bawang merah,vegan,Shallot powder,
+183,bubuk bawang putih,vegan,Garlic powder,
+184,bubuk cabai,vegan,Chilli powder,
+185,bubuk cabe,vegan,Chilli powder,
+186,bubuk coklat,vegan,Chocolate powder,
+187,bubuk full cream,not_vegan,Full cream powder,From milk
+188,bubuk jagung,vegan,Corn powder,
+189,bubuk jahe,vegan,Ginger powder,
+190,bubuk kakao,vegan,Cocoa powder,
+191,bubuk kecap,vegan,Soy sauce powder,
+192,bubuk ketan hitam,vegan,Black glutinous rice powder,
+193,bubuk kokoa,vegan,Cocoa powder,
+194,bubuk kuning telur,not_vegan,Egg yolk powder,From egg
+195,bubuk lada,vegan,Pepper powder,
+196,bubuk lada putih,vegan,White pepper powder,
+197,bubuk lengkuas,vegan,Galangal powder,
+198,bubuk merica,vegan,Pepper powder,
+199,bubuk milo (mengandung barli),not_vegan,Milo powder (contains barley),Contains milk
+200,bubuk ovaltine,not_vegan,Ovaltine powder,Contains milk
+201,bubuk pengembang,vegan,Raising agent,
+202,bubuk rumput laut,vegan,Seaweed powder,
+203,bubuk soda kue,vegan,Baking soda powder,
+204,bubuk spirulina,vegan,Spirulina powder,
+205,bubuk susu,not_vegan,Milk powder,From milk
+206,bubuk whey,not_vegan,Whey powder,From milk
+207,bubuk whey (mengandung susu),not_vegan,Whey powder (contains milk),From milk
+208,bubuk yogurt,both,Yogurt powder,Usually from milk
+209,bulir jeruk,vegan,Orange pulp,
+210,bulu,not_vegan,Feathers,From birds
+211,bulu ayam,not_vegan,Chicken feathers,From chickens
+212,bumbu asam amino (mengandung penguat rasa dinatrium inosinat,not_vegan,Amino acid seasoning (with flavour enhancer disodium inosinate),Can be animal-derived
+213,bumbu bumbu,both,Seasonings,May contain animal products
+214,bumbu keju,not_vegan,Cheese seasoning,From milk
+215,bumbu kuning,vegan,Yellow spice paste,
+216,bumbu kunyit,vegan,Turmeric seasoning,
+217,bumbu rasa daging sapi,not_vegan,Beef-flavoured seasoning,Contains beef
+218,bumbu rasa sapi panggang,not_vegan,Roast beef seasoning,Contains beef
+219,bumbu sosis,not_vegan,Sausage seasoning,Contains meat
+220,bumbu-bumbu lain,both,Other seasonings,May contain animal products
+221,buncis,vegan,Green beans,
+222,bunga melati,vegan,Jasmine flower,
+223,bunga pepaya,vegan,Papaya flower,
+224,bunga turi,vegan,Turi flower,
+225,butiran kacang mede,vegan,Cashew pieces,
+226,cabai,vegan,Chilli,
+227,cabai kering,vegan,Dried chilli,
+228,cabai merah,vegan,Red chilli,
+229,cabai rawit,vegan,Bird's eye chilli,
+230,cabe,vegan,Chilli,
+231,cafeine,vegan,Caffeine,
+232,caffeine,vegan,Caffeine,
+233,carnauba sesuatu,vegan,Carnauba (wax),
+234,choline,both,Choline,Can be either
+235,choroline bitartate,both,Choline bitartrate,Can be either
+236,cis-9-octadecenoic asam,not_vegan,Oleic acid (cis-9-octadecenoic),Can be from animal fat
+237,cochineal,not_vegan,Cochineal (carmine),From insects
+238,cokelat,vegan,Chocolate,
+239,cokelat bubuk,vegan,Chocolate powder,
+240,cokelat pelapis,both,Chocolate coating,May contain milk
+241,cokelat pelapis dengan butiran kacang mede,both,Chocolate coating with cashew pieces,May contain milk
+242,cokelat susu bubuk,not_vegan,Milk chocolate powder,From milk
+243,coklat,vegan,Chocolate,
+244,coklat bubuk,both,Chocolate powder,May contain milk
+245,coklat hitam batangan,vegan,Dark chocolate bar,
+246,coklat massa,vegan,Cocoa mass,
+247,coklat susu (gula massa kakao mentega),not_vegan,"Milk chocolate (sugar, cocoa mass, butter)",From milk
+248,cone wafer,not_vegan,Wafer cone,Often contains milk or egg
+249,cuka,vegan,Vinegar,
+250,cuka putih,vegan,White vinegar,
+251,cyanocobalamine,vegan,Cyanocobalamin (vitamin B12),
+252,daging,not_vegan,Meat,Meat
+253,daging ayam,not_vegan,Chicken meat,Meat
+254,daging ayam bubuk,not_vegan,Chicken meat powder,Meat
+255,daging dada ayam,not_vegan,Chicken breast,Meat
+256,daging paha ayam,not_vegan,Chicken thigh,Meat
+257,daging sapi,not_vegan,Beef,Meat
+258,damar,vegan,Damar resin,
+259,darah,not_vegan,Blood,From animals
+260,dashi,both,Dashi (Japanese stock),Often made with fish
+261,daun bawang,vegan,Spring onion,
+262,daun bluntas,vegan,Beluntas leaves,
+263,daun gandaria,vegan,Gandaria leaves,
+264,daun jambu,vegan,Guava leaves,
+265,daun jeruk parut,vegan,Grated lime leaves,
+266,daun kedondong,vegan,Ambarella leaves,
+267,daun kol,vegan,Cabbage leaves,
+268,daun kubis,vegan,Cabbage leaves,
+269,daun pandan,vegan,Pandan leaves,
+270,daun salam,vegan,Bay leaves,
+271,daun selasih,vegan,Basil leaves,
+272,daun singkong,vegan,Cassava leaves,
+273,daun teh,vegan,Tea leaves,
+274,daun teh hijau,vegan,Green tea leaves,
+275,dekstrin,vegan,Dextrin,
+276,dekstrosa,vegan,Dextrose,
+277,dekstrosa monohidrat,vegan,Dextrose monohydrate,
+278,denda agen,not_vegan,Fining agent,"Often from fish, egg or gelatin"
+279,dexpanthenol,vegan,Dexpanthenol,
+280,digliserida,vegan,Diglycerides,
+281,dikalsium fosfat,vegan,Dicalcium phosphate,
+282,dinatrium 5-guanylat,vegan,Disodium 5'-guanylate,
+283,dinatrium 5-inosinat,vegan,Disodium 5'-inosinate,
+284,dinatrium guanilat,both,Disodium guanylate,Can be from fish
+285,dinatrium inosinat,vegan,Disodium inosinate,
+286,distilasi,vegan,Distillation,
+287,e325,both,E325 (sodium lactate),Can be either
+288,edta,vegan,EDTA,
+289,ekstra malt,vegan,Malt extract,
+290,ekstra mlat,vegan,Malt extract,
+291,ekstrak buah,vegan,Fruit extract,
+292,ekstrak daun stevia,vegan,Stevia leaf extract,
+293,ekstrak gingseng,vegan,Ginseng extract,
+294,ekstrak kopi,vegan,Coffee extract,
+295,ekstrak malt,vegan,Malt extract,
+296,ekstrak malt (barli),vegan,Malt extract (barley),
+297,ekstrak ragi,vegan,Yeast extract,
+298,ekstrak teh putih,vegan,White tea extract,
+299,ekstrak tiram,not_vegan,Oyster extract,From shellfish
+300,elastis,not_vegan,Elastin,From animal tissue
+301,emulsifier,both,Emulsifier,Plant or animal fat
+302,emulsifier e471,both,Emulsifier E471,Plant or animal fat
+303,enzim,not_vegan,Enzymes,Can be animal-derived
+304,enzim protease,both,Protease enzyme,Can be either
+305,ergokalsiferol,not_vegan,Ergocalciferol (vitamin D2),Can be animal-derived
+306,ergosterol,not_vegan,Ergosterol,Can be animal-derived
+307,estradiol,not_vegan,Estradiol,Can be animal-derived
+308,estrogen,not_vegan,Estrogen,Can be animal-derived
+309,etanol,vegan,Ethanol,
+310,etil alkohol,vegan,Ethyl alcohol,
+311,etil laktat,vegan,Ethyl lactate,
+312,fc espresso extract,vegan,Espresso extract,
+313,fenilalanin,vegan,Phenylalanine,
+314,flavouring,both,Flavouring,Source not stated
+315,folat,not_vegan,Folate,Can be animal-derived
+316,fruktosa,vegan,Fructose,
+317,galakto oligosakarida (mengandung laktosa),not_vegan,Galacto-oligosaccharides (contains lactose),From milk
+318,gandum,vegan,Wheat,
+319,gandum serpihan,vegan,Wheat flakes,
+320,garam,vegan,Salt,
+321,garam beryodium,vegan,Iodised salt,
+322,garam laut,vegan,Sea salt,
+323,garam laut himalaya,vegan,Himalayan sea salt,
+324,garam nacl,vegan,Salt (NaCl),
+325,gel,not_vegan,Gel,Can contain gelatin
+326,gelatin,not_vegan,Gelatin,From animal bones and skin
+327,gemuk,not_vegan,Fat (tallow),Animal fat
+328,ghee,not_vegan,Ghee,From milk
+329,gilserol,not_vegan,Glycerol,Can be from animal fat
+330,gips,vegan,Gypsum,
+331,glasir kembang gula,not_vegan,Confectionery glaze,Often shellac
+332,gliserida,not_vegan,Glycerides,Can be from animal fat
+333,gliserin,vegan,Glycerin,
+334,glisin,not_vegan,Glycine,Can be animal-derived
+335,glukosa,vegan,Glucose,
+336,glukosamin,not_vegan,Glucosamine,Usually from shellfish
+337,glukosamin hcl,not_vegan,Glucosamine HCl,Usually from shellfish
+338,glutamat,vegan,Glutamate,
+339,gluten,vegan,Gluten,
+340,gluten gandum,vegan,Wheat gluten,
+341,gluten jagung,vegan,Corn gluten,
+342,guanilate,vegan,Guanylate,
+343,guar gum,vegan,Guar gum,
+344,guarani,vegan,Guarana,
+345,gula,vegan,Sugar,
+346,gula alami,vegan,Natural sugar,
+347,gula aren,vegan,Palm sugar,
+348,gula bit,vegan,Beet sugar,
+349,gula kastor,vegan,Caster sugar,
+350,gula kelapa,vegan,Coconut sugar,
+351,gula murni,vegan,Pure sugar,
+352,gula pasir,vegan,Granulated sugar,
+353,gula tebu,vegan,Cane sugar,
+354,gula tetes,vegan,Molasses,
+355,havermut utuh,vegan,Whole oats,
+356,hesperidin,vegan,Hesperidin,
+357,hidrogen peroksida,vegan,Hydrogen peroxide,
+358,hidrogenasi,vegan,Hydrogenated (oil),
+359,hidrokortison,not_vegan,Hydrocortisone,Can be animal-derived
+360,hidroksianisol terbutilasi,vegan,Butylated hydroxyanisole (BHA),
+361,hidroksipropil metilselulosa,vegan,Hydroxypropyl methylcellulose,
+362,hidroksitoluena terbutilasi,vegan,Butylated hydroxytoluene (BHT),
+363,hidrolisat protein nabati,vegan,Hydrolysed vegetable protein,
+364,hidrolisat protein susu,not_vegan,Hydrolysed milk protein,From milk
+365,hipermelosa,vegan,Hypromellose,
+366,hofa,vegan,HOFA (high-oleic oil),
+367,hpmc,vegan,HPMC,
+368,ikan,not_vegan,Fish,Fish
+369,ikan sardine,not_vegan,Sardine,Fish
+370,inositol,both,Inositol,Can be either
+371,inulin,vegan,Inulin,
+372,isinglass,not_vegan,Isinglass,From fish
+373,isolat protein kedelai,vegan,Soy protein isolate,
+374,isomalt,vegan,Isomalt,
+375,jagung,vegan,Corn,
+376,jagung kering giling,vegan,Dried ground corn,
+377,jahe,vegan,Ginger,
+378,jamur kuping,vegan,Wood ear mushroom,
+379,jamur meram,vegan,Straw mushroom,
+380,jamur sagu,vegan,Sago mushroom,
+381,jamur tiram,vegan,Oyster mushroom,
+382,jantung pisang,vegan,Banana blossom,
+383,jarak,not_vegan,Castor (castoreum),From beavers
+384,jeli,vegan,Jelly,
+385,jengkol,vegan,Jengkol bean,
+386,jeruk nipis,vegan,Lime,
+387,jus lemon bubuk,vegan,Lemon juice powder,
+388,kacang,vegan,Nuts / beans,
+389,kacang almond,vegan,Almond,
+390,kacang hazel,vegan,Hazelnut,
+391,kacang kapri,vegan,Peas,
+392,kacang kedelai,vegan,Soybeans,
+393,kacang mede,vegan,Cashew,
+394,kacang mente,vegan,Cashew,
+395,kacang merah,vegan,Red beans,
+396,kacang mete,vegan,Cashew,
+397,kacang panjang,vegan,Long beans,
+398,kacang polong,vegan,Peas,
+399,kacang ranti,vegan,Ranti beans,
+400,kacang tanah,vegan,Peanuts,
+401,kacang tanah sangrai,vegan,Roasted peanuts,
+402,kakao bubuk,vegan,Cocoa powder,
+403,kakao massa,vegan,Cocoa mass,
+404,kakao massa glukosa,vegan,"Cocoa mass, glucose",
+405,kalakai,vegan,Kelakai fern,
+406,kaldu ayam alami,not_vegan,Natural chicken stock,From chicken
+407,kalium,both,Potassium,Can be either
+408,kalium bitartrate,vegan,Potassium bitartrate,
+409,kalium hidrogen tartrat,vegan,Potassium hydrogen tartrate,
+410,kalium karbonat,vegan,Potassium carbonate,
+411,kalium klorida,vegan,Potassium chloride,
+412,kalsium,both,Calcium,Can be from bone or shell
+413,kalsium karbonat,both,Calcium carbonate,Can be from shell
+414,kalsium klorida,vegan,Calcium chloride,
+415,kalsium laktat,both,Calcium lactate,Can be either
+416,kalsium pantotenat,vegan,Calcium pantothenate,
+417,kalsium sulfat,vegan,Calcium sulphate,
+418,kangkung,vegan,Water spinach,
+419,kanji,vegan,Starch,
+420,karagenan,vegan,Carrageenan,
+421,karamel,vegan,Caramel,
+422,karamel i,vegan,Caramel I,
+423,karbamid,not_vegan,Carbamide (urea),Can be from animal urine
+424,karbohidrat,vegan,Carbohydrates,
+425,karbon aktif,not_vegan,Activated carbon,Can be from bone char
+426,karmoisin ci 14720,vegan,Carmoisine CI 14720,
+427,karotenoid,not_vegan,Carotenoids,Can be animal-derived
+428,karotin,not_vegan,Carotene,Can be animal-derived
+429,kasein,not_vegan,Casein,From milk
+430,kayu manis,vegan,Cinnamon,
+431,kecap asin,vegan,Salty soy sauce,
+432,kecap manis,vegan,Sweet soy sauce,
+433,kedelai,vegan,Soybean,
+434,keju,not_vegan,Cheese,From milk
+435,keju bubuk,not_vegan,Cheese powder,From milk
+436,keju bubuk (mengandung penguat rasa mononatrium glutamat dan dinatrium-5-ribonukleotida,not_vegan,Cheese powder (with flavour enhancers MSG and disodium ribonucleotides),From milk
+437,keju cheddar,not_vegan,Cheddar cheese,From milk
+438,keju krim,not_vegan,Cream cheese,From milk
+439,kelapa,vegan,Coconut,
+440,kelapa kering,vegan,Desiccated coconut,
+441,kelapa parut,vegan,Grated coconut,
+442,kembang kol,vegan,Cauliflower,
+443,kemiri,vegan,Candlenut,
+444,kentang,vegan,Potato,
+445,keping jagung,vegan,Corn flakes,
+446,kerang,not_vegan,Clams / shellfish,Shellfish
+447,keratin,not_vegan,Keratin,"From hair, feathers or horn"
+448,ketela,vegan,Cassava,
+449,ketimun,vegan,Cucumber,
+450,ketumbar,vegan,Coriander,
+451,kismis,vegan,Raisins,
+452,kismis merah kering,vegan,Dried red currants,
+453,kitosan,not_vegan,Chitosan,From shellfish
+454,koenzim,not_vegan,Coenzyme,Can be animal-derived
+455,kolagen,not_vegan,Collagen,From animal skin and bones
+456,kolang kaling,vegan,Sugar palm fruit (kolang-kaling),
+457,kolekalsiferol,both,Cholecalciferol (vitamin D3),"Usually from sheep wool, sometimes lichen"
+458,kolesterol,not_vegan,Cholesterol,From animals
+459,kolin,both,Choline,Can be either
+460,kolin bitartrate,not_vegan,Choline bitartrate,Can be animal-derived
+461,kondisioner adonan,not_vegan,Dough conditioner,Can be animal-derived
+462,konnyaku bubuk,vegan,Konjac powder,
+463,konsentrat bluberi,vegan,Blueberry concentrate,
+464,konsentrat jambu,vegan,Guava concentrate,
+465,konsentrat jeruk,vegan,Orange concentrate,
+466,konsentrat kedelai,vegan,Soy concentrate,
+467,konsentrat stroberi,vegan,Strawberry concentrate,
+468,konsentrat whey,not_vegan,Whey concentrate,From milk
+469,kopi,vegan,Coffee,
+470,kopi bubuk,vegan,Ground coffee,
+471,kopi instant,vegan,Instant coffee,
+472,kopi instant susu bubuk,not_vegan,Instant coffee with milk powder,From milk
+473,kopi murni,vegan,Pure coffee,
+474,kopi rendah asam,vegan,Low-acid coffee,
+475,koro,vegan,Koro beans,
+476,kortikosteroid,not_vegan,Corticosteroids,Can be animal-derived
+477,kortison,not_vegan,Cortisone,Can be animal-derived
+478,krim coklat,both,Chocolate cream,Often contains milk
+479,krim dari tartar,vegan,Cream of tartar,
+480,krim rasa susu (mengandung susu),not_vegan,Milk-flavoured cream (contains milk),From milk
+481,krim segar,both,Fresh cream,Dairy or plant cream
+482,krimer,both,Creamer,Dairy or plant-based
+483,krimer nabati,vegan,Plant-based creamer,
+484,kromium pikolinat,vegan,Chromium picolinate,
+485,kuinolin kuning,both,Quinoline yellow,Can be either
+486,kulit,not_vegan,Leather,From animal skin
+487,kulit berbulu musang kecil,not_vegan,Weasel fur,From animals
+488,kulit gandum,vegan,Wheat bran,
+489,kulit hewan,not_vegan,Animal skin,From animals
+490,kulit melinjo,vegan,Melinjo skin,
+491,kuning telur,not_vegan,Egg yolk,From egg
+492,kunyit,vegan,Turmeric,
+493,l-sistein,both,L-cysteine,Often from feathers or hair
+494,labu kuning,vegan,Pumpkin,
+495,labu siam,vegan,Chayote,
+496,lada,vegan,Pepper,
+497,lada hitam,vegan,Black pepper,
+498,lada putih,vegan,White pepper,
+499,laktase,not_vegan,Lactase,Can be animal-derived
+500,laktosa,not_vegan,Lactose,From milk
+501,lanogen,not_vegan,Lanogene,From sheep wool
+502,lanolin,not_vegan,Lanolin,From sheep wool
+503,lemak,not_vegan,Fat,Can be animal fat
+504,lemak ayam,not_vegan,Chicken fat,Animal fat
+505,lemak babi,not_vegan,Lard,Animal fat
+506,lemak coklat,vegan,Cocoa fat,
+507,lemak dan minyak hewan,not_vegan,Animal fats and oils,Animal fat
+508,lemak kakao,vegan,Cocoa butter,
+509,lemak nabati,vegan,Vegetable fat,
+510,lemak nabati (mengandung antioksidan tokoferol),vegan,Vegetable fat (with tocopherol antioxidant),
+511,lemak nabati terhidrogenasi,vegan,Hydrogenated vegetable fat,
+512,lemak nabati tidak terhidrogenasi,vegan,Non-hydrogenated vegetable fat,
+513,lemak reroti,not_vegan,Shortening,Can be animal fat
+514,lemak reroti (mengandung antioksidan bha),not_vegan,Shortening (with BHA antioxidant),Can be animal fat
+515,lemak sayuran (kelapa sawit shea),vegan,"Vegetable fat (palm, shea)",
+516,lemak susu,not_vegan,Milk fat,From milk
+517,lemak susu anhidrat,not_vegan,Anhydrous milk fat,From milk
+518,lemak wol,not_vegan,Wool fat (lanolin),From sheep wool
+519,lengkuas,vegan,Galangal,
+520,lepok,vegan,Lepok,
+521,lesitin,both,Lecithin,"From soy, sunflower or egg"
+522,lesitin kedelai,vegan,Soy lecithin,
+523,levulosa,vegan,Levulose (fructose),
+524,lilin karnauba,vegan,Carnauba wax,
+525,lilin lebah,not_vegan,Beeswax,From bees
+526,lipase,not_vegan,Lipase,Can be animal-derived
+527,lisitin kedelai,vegan,Soy lecithin,
+528,lontar,vegan,Palmyra palm,
+529,lumut irlandia,vegan,Irish moss,
+530,lutein,vegan,Lutein,
+531,lysine,both,Lysine,Can be either
+532,madu,not_vegan,Honey,From bees
+533,madu murni,not_vegan,Pure honey,From bees
+534,magnesium karbonat,both,Magnesium carbonate,Can be either
+535,maizena,vegan,Cornstarch,
+536,makanan gluten jagung,vegan,Corn gluten meal,
+537,makanan ragi,vegan,Yeast food,
+538,malt,vegan,Malt,
+539,maltodekstrin,vegan,Maltodextrin,
+540,maltol,vegan,Maltol,
+541,maltosa,vegan,Maltose,
+542,mangan sulfat,vegan,Manganese sulphate,
+543,manisan cranberry,vegan,Candied cranberry,
+544,manitol,vegan,Mannitol,
+545,margarin,vegan,Margarine,
+546,membalikkan gula,vegan,Invert sugar,
+547,membalikkan sirup gula,vegan,Invert sugar syrup,
+548,mentega,both,Butter,Dairy butter or plant butter
+549,mentega kakao,vegan,Cocoa butter,
+550,mentega tawar,both,Unsalted butter,Dairy butter or plant butter
+551,merica,vegan,Pepper,
+552,mete,vegan,Cashew,
+553,metionin,not_vegan,Methionine,Can be animal-derived
+554,mineral,vegan,Minerals,
+555,mineral garam beryodium,vegan,Iodised salt (mineral),
+556,mineral kalsium karbonat,vegan,Calcium carbonate (mineral),
+557,mineral trikalsium fosfat,both,Tricalcium phosphate,Can be from bone
+558,mineral vit a,vegan,Vitamin A (mineral mix),
+559,mineral vitamin a,vegan,Vitamin A (mineral mix),
+560,mineral zat besi,vegan,Iron (mineral),
+561,minyak,not_vegan,Oil,Source not stated
+562,minyak biji bunga matahari,vegan,Sunflower seed oil,
+563,minyak cabe,vegan,Chilli oil,
+564,minyak esensial,vegan,Essential oil,
+565,minyak hati hiu,not_vegan,Shark liver oil,From fish
+566,minyak hati ikan,not_vegan,Fish liver oil,From fish
+567,minyak hati ikan cod,not_vegan,Cod liver oil,From fish
+568,minyak ikan,not_vegan,Fish oil,From fish
+569,minyak kedelai,vegan,Soybean oil,
+570,minyak kelapa,vegan,Coconut oil,
+571,minyak kelapa sawit,vegan,Palm oil,
+572,minyak mineral,vegan,Mineral oil,
+573,minyak mustard,vegan,Mustard oil,
+574,minyak nabati,vegan,Vegetable oil,
+575,minyak nabati (mengandung antioksidan bha),vegan,Vegetable oil (with BHA antioxidant),
+576,minyak nabati (mengandung antioksidan tbhq),vegan,Vegetable oil (with TBHQ antioxidant),
+577,minyak olein kelapa sawit,vegan,Palm olein oil,
+578,minyak sawit,vegan,Palm oil,
+579,minyak sawit terhidrogenasi,vegan,Hydrogenated palm oil,
+580,minyak sayur,vegan,Vegetable oil,
+581,minyak sayur (mengandung ammonium dan natrium bikarbonat),vegan,Vegetable oil (with ammonium and sodium bicarbonate),
+582,minyak sayur mengandung antioksidan (bha),vegan,Vegetable oil with antioxidant (BHA),
+583,minyak wijen,vegan,Sesame oil,
+584,monogliserida,not_vegan,Monoglycerides,Can be from animal fat
+585,mononatrium glutamat,vegan,Monosodium glutamate,
+586,monosodium glutamat,vegan,Monosodium glutamate,
+587,msg,vegan,MSG,
+588,musang,not_vegan,Civet,From animals
+589,nabati,vegan,Plant-based,
+590,nanas,vegan,Pineapple,
+591,nangka,vegan,Jackfruit,
+592,nata de coco,vegan,Nata de coco,
+593,natrium askorbat,vegan,Sodium ascorbate,
+594,natrium benzoat,vegan,Sodium benzoate,
+595,natrium benzoate,vegan,Sodium benzoate,
+596,natrium bikarbonat,vegan,Sodium bicarbonate,
+597,natrium hidrogen karbonat,vegan,Sodium hydrogen carbonate,
+598,natrium hidroksida,vegan,Sodium hydroxide,
+599,natrium karboksimetilselulosa,vegan,Sodium carboxymethylcellulose,
+600,natrium karbonat,vegan,Sodium carbonate,
+601,natrium klorida,vegan,Sodium chloride,
+602,natrium metabisulfit,vegan,Sodium metabisulphite,
+603,natrium sitrat,vegan,Sodium citrate,
+604,natrium tartrat,vegan,Sodium tartrate,
+605,natrium tripolifosfat,vegan,Sodium tripolyphosphate,
+606,niacicinamide,both,Niacinamide,Can be either
+607,niacinamide,vegan,Niacinamide,
+608,niasin,vegan,Niacin,
+609,nikotinamida,vegan,Nicotinamide,
+610,norbixin,vegan,Norbixin (annatto),
+611,oat,vegan,Oats,
+612,oat serpihan,vegan,Oat flakes,
+613,olean,not_vegan,Olean (olestra),Can be animal-derived
+614,oleil alkohol,not_vegan,Oleyl alcohol,Can be from animal fat
+615,oleoresin,vegan,Oleoresin,
+616,olestra,not_vegan,Olestra,Can be animal-derived
+617,omega 3,both,Omega-3,From fish or algae
+618,ovaltine bubuk,not_vegan,Ovaltine powder,Contains milk
+619,oyong,vegan,Luffa,
+620,padatan susu,not_vegan,Milk solids,From milk
+621,"padatan susu (susu bubuk skim, susu bubuk)",not_vegan,"Milk solids (skim milk powder, milk powder)",From milk
+622,padatan susu sapi,not_vegan,Cow's milk solids,From milk
+623,palmitat,not_vegan,Palmitate,Can be from animal fat
+624,pandan,vegan,Pandan,
+625,panili,vegan,Vanilla,
+626,pankreatin,not_vegan,Pancreatin,From animal pancreas
+627,panthenol,not_vegan,Panthenol,Can be animal-derived
+628,pantotenat,both,Pantothenate,Can be either
+629,papain,vegan,Papain,
+630,paprika,vegan,Paprika,
+631,paprika oleoresin,vegan,Paprika oleoresin,
+632,parafin,vegan,Paraffin,
+633,pasta kacang,vegan,Peanut paste,
+634,pasta tomat,vegan,Tomato paste,
+635,pati,vegan,Starch,
+636,pati jagung,vegan,Cornstarch,
+637,pati makanan yang dimodifikasi,not_vegan,Modified food starch,Can be processed with animal enzymes
+638,pati yang dimodifikasi,not_vegan,Modified starch,Can be processed with animal enzymes
+639,pegemulsi lesitin kedelai,vegan,Emulsifier soy lecithin,
+640,pektin,vegan,Pectin,
+641,pelapis,both,Coating,Can be shellac or beeswax
+642,pelapis lilin karnauba,vegan,Carnauba wax coating,
+643,pelapis shellac,not_vegan,Shellac coating,From lac insects
+644,pelembab,not_vegan,Humectant,Can be animal-derived
+645,pemanis alami,both,Natural sweetener,Can be honey
+646,pemanis alami glikosida steviol,vegan,Natural sweetener steviol glycosides,
+647,pemanis bergizi,vegan,Nutritive sweetener,
+648,pemanis buatan,vegan,Artificial sweetener,
+649,pemanis nonnutrisi,vegan,Non-nutritive sweetener,
+650,pemantap,vegan,Stabiliser,
+651,pemantap xanthan gum,vegan,Stabiliser xanthan gum,
+652,pemberi tekstur,vegan,Texturiser,
+653,penambah rasa,not_vegan,Flavour enhancer,Can be from meat or fish
+654,pencita rasa vanili,vegan,Vanilla flavouring,
+655,pengasaman,not_vegan,Acidifier,Can be animal-derived
+656,pengatur asam sitrat,vegan,Acidity regulator citric acid,
+657,pengatur keasaman,vegan,Acidity regulator,
+658,pengatur keasaman asam asetat,vegan,Acidity regulator acetic acid,
+659,pengatur keasaman asam laktat,vegan,Acidity regulator lactic acid,
+660,pengatur keasaman asam sitrat,vegan,Acidity regulator citric acid,
+661,pengatur keasaman kalium sitrat,vegan,Acidity regulator potassium citrate,
+662,pengatur keasaman natrium sitrat,vegan,Acidity regulator sodium citrate,
+663,pengawet,vegan,Preservative,
+664,pengawet (kalium sorbat dan natrium propionat),vegan,"Preservative (potassium sorbate, sodium propionate)",
+665,pengawet kalium sorbat,vegan,Preservative potassium sorbate,
+666,pengawet makanan natrium benzoat,vegan,Food preservative sodium benzoate,
+667,pengawet makanan natrium nitrit,vegan,Food preservative sodium nitrite,
+668,pengawet natrium nitrit,vegan,Preservative sodium nitrite,
+669,pengawet rasa mononatrium glutamat,vegan,Flavour enhancer monosodium glutamate,
+670,pengembang,vegan,Raising agent,
+671,"pengembang (amonium bikarbonat, natrium bikarbonat)",vegan,"Raising agent (ammonium bicarbonate, sodium bicarbonate)",
+672,"pengembang (natrium bikarbonat, amonium bikarbonat)",vegan,"Raising agent (sodium bicarbonate, ammonium bicarbonate)",
+673,pengembang amonium bikarbonat,vegan,Raising agent ammonium bicarbonate,
+674,pengembang natrium bikarbonat,vegan,Raising agent sodium bicarbonate,
+675,pengembang natrium hidrogen karbonat,vegan,Raising agent sodium hydrogen carbonate,
+676,pengemulsi,not_vegan,Emulsifier,Can be from animal fat
+677,pengemulsi (lesitin kedelai pgpr),vegan,"Emulsifier (soy lecithin, PGPR)",
+678,pengemulsi (lesitin soya dan perisa),vegan,Emulsifier (soy lecithin and flavouring),
+679,pengemulsi leisitin kedelai,vegan,Emulsifier soy lecithin,
+680,pengemulsi lesitin kedelai,vegan,Emulsifier soy lecithin,
+681,pengemulsi lesitin kedelai dan perisa identik alami vanila,vegan,Emulsifier soy lecithin and nature-identical vanilla flavouring,
+682,pengemulsi lesitin kedelai pgpr,vegan,"Emulsifier soy lecithin, PGPR",
+683,pengemulsi lesitin nabati,vegan,Emulsifier plant lecithin,
+684,pengemulsi lestitin kedelai,vegan,Emulsifier soy lecithin,
+685,pengemulsi nabati,vegan,Plant-based emulsifier,
+686,pengemulsi nabati (mengandung lesitin kedelai),vegan,Plant-based emulsifier (contains soy lecithin),
+687,"pengemulsi nabati (mono dan digliserida asam lemak, lesitin kedelai, esterpoligliserol asam risinoleat terinteresterifikasi)",vegan,"Plant-based emulsifier (mono- and diglycerides, soy lecithin, PGPR)",
+688,pengemulsi nabati lesitin,vegan,Plant-based emulsifier lecithin,
+689,pengemulsi nabati mengandung lesitin kedelai,vegan,Plant-based emulsifier with soy lecithin,
+690,pengemulsi nabati perisa alami,vegan,"Plant-based emulsifier, natural flavouring",
+691,pengental,both,Thickener,Can be gelatin
+692,pengental gom santan,vegan,Thickener coconut gum,
+693,pengental hidroksipropil dipati fosfat,vegan,Thickener hydroxypropyl distarch phosphate,
+694,pengental hidroksipropil fosfat,vegan,Thickener hydroxypropyl phosphate,
+695,pengental nabati,vegan,Plant-based thickener,
+696,penguat adonan,vegan,Dough improver,
+697,penguat rasa,both,Flavour enhancer,Can be from meat or fish
+698,penguat rasa dinatrium 5-guanylat,vegan,Flavour enhancer disodium 5'-guanylate,
+699,penguat rasa dinatrium 5-inosinat,vegan,Flavour enhancer disodium 5'-inosinate,
+700,penguat rasa mononatrium,vegan,Flavour enhancer monosodium,
+701,penguat rasa mononatrium glutamat,vegan,Flavour enhancer monosodium glutamate,
+702,penstabil,both,Stabiliser,Can be gelatin
+703,"penstabil (kalsium karbonat, gom xanthan, hidroksipropil dipati fostfat)",not_vegan,"Stabiliser (calcium carbonate, xanthan gum, hydroxypropyl distarch phosphate)",Calcium carbonate can be from shell
+704,penstabil fosfat,both,Phosphate stabiliser,Can be from bone
+705,penstabil gelatin sapi,not_vegan,Beef gelatin stabiliser,From cattle
+706,penstabil nabati,vegan,Plant-based stabiliser,
+707,penstabil nabati & perisa coklat,vegan,Plant-based stabiliser and chocolate flavouring,
+708,pepaya,vegan,Papaya,
+709,pepsin,not_vegan,Pepsin,From pig stomach
+710,perisa,both,Flavouring,Source not stated
+711,perisa (vanilin coklat),vegan,"Flavouring (vanillin, chocolate)",
+712,perisa alam,vegan,Natural flavouring,
+713,perisa alami,vegan,Natural flavouring,
+714,perisa alami buah - buahan,vegan,Natural fruit flavouring,
+715,perisa alami citrus,vegan,Natural citrus flavouring,
+716,perisa alami cokelat,vegan,Natural chocolate flavouring,
+717,perisa alami luo han guo,vegan,Natural monk fruit flavouring,
+718,perisa alami sitrun,vegan,Natural lemon flavouring,
+719,perisa alami susu,not_vegan,Natural milk flavouring,From milk
+720,perisa arfisial,vegan,Artificial flavouring,
+721,perisa artifasial vanila,vegan,Artificial vanilla flavouring,
+722,perisa artificial coklat,vegan,Artificial chocolate flavouring,
+723,perisa artifisial,vegan,Artificial flavouring,
+724,perisa artifisial rempah - rempah,vegan,Artificial spice flavouring,
+725,perisa artifisial teh hijau,vegan,Artificial green tea flavouring,
+726,perisa artifisial vanilla,vegan,Artificial vanilla flavouring,
+727,perisa ayam,not_vegan,Chicken flavouring,From chicken
+728,perisa bawang bombay,vegan,Onion flavouring,
+729,perisa coklat,vegan,Chocolate flavouring,
+730,perisa identik alami,vegan,Nature-identical flavouring,
+731,perisa identik alami (cokelat susu kental manis vanila),vegan,"Nature-identical flavouring (milk chocolate, condensed milk, vanilla)",
+732,perisa identik alami ayam,not_vegan,Nature-identical chicken flavouring,From chicken
+733,perisa identik alami bunga melati,vegan,Nature-identical jasmine flavouring,
+734,perisa identik alami cokelat,vegan,Nature-identical chocolate flavouring,
+735,perisa identik alami coklat,vegan,Nature-identical chocolate flavouring,
+736,perisa identik alami ethyl vanilin,vegan,Nature-identical ethyl vanillin,
+737,perisa identik alami jambu,vegan,Nature-identical guava flavouring,
+738,perisa identik alami madu,vegan,Nature-identical honey flavouring,
+739,perisa identik alami teh melati,vegan,Nature-identical jasmine tea flavouring,
+740,perisa identik alami vanila,vegan,Nature-identical vanilla flavouring,
+741,perisa identik alami vanili,vegan,Nature-identical vanilla flavouring,
+742,perisa jeruk,vegan,Orange flavouring,
+743,perisa karamel,vegan,Caramel flavouring,
+744,perisa keju bubuk,not_vegan,Cheese powder flavouring,From milk
+745,perisa kopi,vegan,Coffee flavouring,
+746,perisa sapi,not_vegan,Beef flavouring,From beef
+747,perisa sintetik,vegan,Synthetic flavouring,
+748,perisa sintetik & alami,vegan,Synthetic and natural flavouring,
+749,perisa sintetik (mengandung antioksidan asma askorbat),vegan,Synthetic flavouring (with ascorbic acid antioxidant),
+750,perisa sintetik (vanilla dan custard),vegan,Synthetic flavouring (vanilla and custard),
+751,perisa sintetik ayam,vegan,Synthetic chicken flavouring,
+752,perisa sintetik cokelat,vegan,Synthetic chocolate flavouring,
+753,perisa sintetik coklat,vegan,Synthetic chocolate flavouring,
+754,perisa sintetik jeruk,vegan,Synthetic orange flavouring,
+755,perisa sintetik karamel,vegan,Synthetic caramel flavouring,
+756,perisa sintetik keju,vegan,Synthetic cheese flavouring,
+757,perisa sintetik kelapa,vegan,Synthetic coconut flavouring,
+758,perisa sintetik kopi,vegan,Synthetic coffee flavouring,
+759,perisa sintetik krim susu,vegan,Synthetic milk cream flavouring,
+760,perisa sintetik susu,vegan,Synthetic milk flavouring,
+761,perisa sintetik vanila,vegan,Synthetic vanilla flavouring,
+762,perisa sintetik vanilla,vegan,Synthetic vanilla flavouring,
+763,perisa sitentik yogurt,vegan,Synthetic yogurt flavouring,
+764,perisa sitrus,vegan,Citrus flavouring,
+765,perisa stroberi,vegan,Strawberry flavouring,
+766,perisa vanila,vegan,Vanilla flavouring,
+767,perisa vanili,vegan,Vanilla flavouring,
+768,perisa vanilla,vegan,Vanilla flavouring,
+769,permen karet kacang belalang,vegan,Locust bean gum,
+770,permiks,both,Premix,Can contain animal-derived vitamins
+771,pewarna,both,Colouring,Can be carmine (insects)
+772,pewarna alami,both,Natural colouring,Can be carmine (insects)
+773,pewarna alami karamel i,vegan,Natural colouring caramel I,
+774,pewarna alami merah bit,vegan,Natural colouring beetroot red,
+775,pewarna karamel,vegan,Caramel colouring,
+776,pewarna karamel kelas iv,vegan,Caramel colouring class IV,
+777,pewarna makanan,both,Food colouring,Can be carmine (insects)
+778,pewarna makanan beta karoten cl 75130,vegan,Food colouring beta-carotene CI 75130,
+779,pewarna makanan cokelat,vegan,Brown food colouring,
+780,pewarna merah bit,vegan,Beetroot red colouring,
+781,pewarna natural,vegan,Natural colouring,
+782,pewarna penguat rasa ribotida,vegan,"Colouring, flavour enhancer ribonucleotides",
+783,pewarna sintetik,vegan,Synthetic colouring,
+784,piridoksal,vegan,Pyridoxal,
+785,piridoksamin,vegan,Pyridoxamine,
+786,piridoksin,vegan,Pyridoxine (vitamin B6),
+787,piridoksin hidroklorida,vegan,Pyridoxine hydrochloride,
+788,plasenta,not_vegan,Placenta,From animals
+789,plester,vegan,Plaster,
+790,plester dari paris,vegan,Plaster of Paris,
+791,polidekstrosa,vegan,Polydextrose,
+792,polietilena,vegan,Polyethylene,
+793,polipeptida,not_vegan,Polypeptides,Can be animal-derived
+794,polisorbat,not_vegan,Polysorbate,Can be from animal fat
+795,polisorbat 80,not_vegan,Polysorbate 80,Can be from animal fat
+796,poncaeau 4r ci.16255,vegan,Ponceau 4R CI 16255,
+797,premiks mineral,not_vegan,Mineral premix,Can contain animal-derived minerals
+798,premiks vitamin,both,Vitamin premix,Can contain animal-derived vitamins
+799,premiks vitamin & meneral,not_vegan,Vitamin and mineral premix,Can contain animal-derived vitamins
+800,"premiks vitamin (b1, b2, b6 dan b12)",not_vegan,"Vitamin premix (B1, B2, B6, B12)",Can contain animal-derived vitamins
+801,premiks vitamin dan mineral,not_vegan,Vitamin and mineral premix,Can contain animal-derived vitamins
+802,premiks vitamin mineral dan antioksidan tokoferol campuran pekat.,not_vegan,"Vitamin, mineral and mixed tocopherol premix",Can contain animal-derived vitamins
+803,progesteron,not_vegan,Progesterone,Can be animal-derived
+804,propilen glikol,vegan,Propylene glycol,
+805,propolis,not_vegan,Propolis,From bees
+806,protease,not_vegan,Protease,Can be animal-derived
+807,protein,both,Protein,Plant or animal
+808,protein kedelai,vegan,Soy protein,
+809,protein susu,not_vegan,Milk protein,From milk
+810,provit b5,both,Provitamin B5,Can be either
+811,provitamin a,not_vegan,Provitamin A,Can be animal-derived
+812,provitamin b5,both,Provitamin B5,Can be either
+813,puff kedelai,vegan,Soy puffs,
+814,putih telur,not_vegan,Egg white,From egg
+815,pyrodoxine,both,Pyridoxine (vitamin B6),Can be either
+816,ragi,vegan,Yeast,
+817,rantai menengah trigliserida minyak (kelapa),vegan,Medium-chain triglyceride oil (coconut),
+818,rasa alami,not_vegan,Natural flavour,Source not stated
+819,rasa buatan,not_vegan,Artificial flavour,Source not stated
+820,raspberry kering,vegan,Dried raspberry,
+821,rempah-rempah,vegan,Spices,
+822,rempah-rempah lain,vegan,Other spices,
+823,retinol,not_vegan,Retinol (vitamin A),Can be animal-derived
+824,riboflavin,vegan,Riboflavin,
+825,rice cripsy,vegan,Rice crispies,
+826,rice crispy,vegan,Rice crispies,
+827,rna,not_vegan,RNA,Can be animal-derived
+828,rolled oat australia,vegan,Australian rolled oats,
+829,royal jelly,not_vegan,Royal jelly,From bees
+830,rutin,vegan,Rutin,
+831,sagu kasbi,vegan,Sago (kasbi),
+832,sagu lempeng,vegan,Sago sheet,
+833,sakarin,vegan,Saccharin,
+834,santan,vegan,Coconut milk,
+835,sapi,not_vegan,Beef / cattle,Meat
+836,sarang madu,not_vegan,Honeycomb,From bees
+837,sari kacang hijau,vegan,Mung bean juice,
+838,sari malt,vegan,Malt extract,
+839,sari malt (barli),vegan,Malt extract (barley),
+840,saus cabai,vegan,Chilli sauce,
+841,saus tiram,not_vegan,Oyster sauce,From oysters
+842,sawi,vegan,Mustard greens,
+843,sawi hijau,vegan,Green mustard greens,
+844,sawi putih,vegan,Chinese cabbage,
+845,sayur kering,vegan,Dried vegetables,
+846,sekuestran,vegan,Sequestrant,
+847,sekuestran kalsium dinatrium edta,vegan,Sequestrant calcium disodium EDTA,
+848,sekuestran natrium polifosfat,vegan,Sequestrant sodium polyphosphate,
+849,seledri,vegan,Celery,
+850,seluestran,vegan,Sequestrant,
+851,semolina jagung,vegan,Corn semolina,
+852,serat pangan larut,vegan,Soluble dietary fibre,
+853,serbuk jeruk,vegan,Orange powder,
+854,serbuk kentang,vegan,Potato powder,
+855,serbuk sari lebah,not_vegan,Bee pollen,From bees
+856,sereal,both,Cereal,May contain milk or honey
+857,sereal jagung,vegan,Corn cereal,
+858,serealia (tepung gandum utuh,vegan,Cereals (whole wheat flour),
+859,serebrosida,not_vegan,Cerebrosides,From animal tissue
+860,serelia,vegan,Cereals,
+861,"serelia (tepung gandum utuh, tepung gandum)",vegan,"Cereals (whole wheat flour, wheat flour)",
+862,serelia beras,vegan,Rice cereal,
+863,setil alkohol,not_vegan,Cetyl alcohol,Can be animal-derived
+864,sianokobalamin,vegan,Cyanocobalamin (vitamin B12),
+865,silikon dioksida,vegan,Silicon dioxide,
+866,siput,not_vegan,Snail,From animals
+867,sirup,vegan,Syrup,
+868,sirup agove,vegan,Agave syrup,
+869,sirup fruktosa,vegan,Fructose syrup,
+870,sirup fruktosa tinggi,vegan,High-fructose syrup,
+871,sirup glikosa,vegan,Glucose syrup,
+872,sirup glukosa,vegan,Glucose syrup,
+873,sirup isomalto oligosakarida,vegan,Isomalto-oligosaccharide syrup,
+874,sirup jagung fruktosa tinggi,vegan,High-fructose corn syrup,
+875,sirup maltosa,vegan,Maltose syrup,
+876,sirup maple,vegan,Maple syrup,
+877,sirup singkong,vegan,Cassava syrup,
+878,sistein,not_vegan,Cysteine,Often from feathers or hair
+879,sistin,not_vegan,Cystine,Often from feathers or hair
+880,skim milk powder,not_vegan,Skim milk powder,From milk
+881,sodium benzoate,vegan,Sodium benzoate,
+882,sodium caseinate,not_vegan,Sodium caseinate,From milk
+883,sodium inosinate,vegan,Sodium inosinate,
+884,sodium karbonat,vegan,Sodium carbonate,
+885,sorbat,vegan,Sorbate,
+886,sorbitan,vegan,Sorbitan,
+887,sorbitol,vegan,Sorbitol,
+888,soya lesithin,vegan,Soy lecithin,
+889,spirulina,vegan,Spirulina,
+890,stabilisator,vegan,Stabiliser,
+891,stearat,not_vegan,Stearate,Can be from animal fat
+892,stearil alkohol,not_vegan,Stearyl alcohol,Can be from animal fat
+893,steroid,not_vegan,Steroids,Can be animal-derived
+894,sterol,not_vegan,Sterols,Can be animal-derived
+895,stroberi,vegan,Strawberry,
+896,sugar,vegan,Sugar,
+897,sukralosa,vegan,Sucralose,
+898,sukrosa,vegan,Sucrose,
+899,surfaktan,vegan,Surfactant,
+900,susu,not_vegan,Milk,From milk
+901,susu bubuk,not_vegan,Milk powder,From milk
+902,susu bubuk (skim & full krim),not_vegan,Milk powder (skim and full cream),From milk
+903,susu bubuk (skim dan full krim),not_vegan,Milk powder (skim and full cream),From milk
+904,susu bubuk dancow (megandung lesitin kedelai),not_vegan,Milk powder (contains soy lecithin),From milk
+905,susu bubuk full cream,not_vegan,Full cream milk powder,From milk
+906,susu bubuk full krim,not_vegan,Full cream milk powder,From milk
+907,susu bubuk skim,not_vegan,Skim milk powder,From milk
+908,susu full krim,not_vegan,Full cream milk,From milk
+909,susu kacang kedelai,vegan,Soy milk,
+910,susu kental manis,both,Sweetened condensed milk,Dairy or plant-based
+911,susu rendah lemak,not_vegan,Low-fat milk,From milk
+912,susu sapi,not_vegan,Cow's milk,From milk
+913,susu skim,not_vegan,Skim milk,From milk
+914,susu skim bubuk,not_vegan,Skim milk powder,From milk
+915,sutra,not_vegan,Silk,From silkworms
+916,talas,vegan,Taro,
+917,tapai singkong,vegan,Fermented cassava (tape),
+918,tapioka,vegan,Tapioca,
+919,tartrazin ci 19140,vegan,Tartrazine CI 19140,
+920,tawas,vegan,Alum,
+921,tebu,vegan,Sugarcane,
+922,teh ekstrak,vegan,Tea extract,
+923,teh hijau,vegan,Green tea,
+924,teh hijau bubuk,vegan,Green tea powder,
+925,teh melati,vegan,Jasmine tea,
+926,telur,not_vegan,Egg,From egg
+927,telur asin,not_vegan,Salted egg,From egg
+928,telur ayam,not_vegan,Chicken egg,From egg
+929,telur bebek,not_vegan,Duck egg,From egg
+930,tempoya,vegan,Tempoyak (fermented durian),
+931,tepung barley,vegan,Barley flour,
+932,tepung beras,vegan,Rice flour,
+933,tepung gandum,vegan,Wheat flour,
+934,tepung gandum utuh,vegan,Whole wheat flour,
+935,tepung jagung,vegan,Corn flour,
+936,tepung kentang,vegan,Potato flour,
+937,tepung lada hitam,vegan,Ground black pepper,
+938,tepung oat,vegan,Oat flour,
+939,tepung sagu,vegan,Sago flour,
+940,tepung tapioka,vegan,Tapioca flour,
+941,tepung terigu,vegan,Wheat flour,
+942,terasi,not_vegan,Shrimp paste (terasi),Made from shrimp
+943,terigu,vegan,Wheat flour,
+944,terong,vegan,Eggplant,
+945,tiamin,vegan,Thiamine,
+946,tiamin hidroklorida,vegan,Thiamine hydrochloride,
+947,tiram,not_vegan,Oyster,Shellfish
+948,tirosin,not_vegan,Tyrosine,Can be animal-derived
+949,toge,vegan,Bean sprouts,
+950,tokoferol,vegan,Tocopherol,
+951,tomat,vegan,Tomato,
+952,tripsin,not_vegan,Trypsin,From animal pancreas
+953,ubi,vegan,Sweet potato / yam,
+954,ubi hutan,vegan,Wild yam,
+955,ubi jalar,vegan,Sweet potato,
+956,ubi rumput,vegan,Ubi rumput (yam),
+957,urea,not_vegan,Urea,Can be from animal urine
+958,vanila,vegan,Vanilla,
+959,vanili,vegan,Vanilla,
+960,vanilli,vegan,Vanilla,
+961,vanillin,vegan,Vanillin,
+962,vitamin,both,Vitamins,Can be animal-derived
+963,vitamin a,not_vegan,Vitamin A,Can be animal-derived
+964,vitamin a palmitat,not_vegan,Vitamin A palmitate,Can be animal-derived
+965,vitamin b-1,vegan,Vitamin B1,
+966,vitamin b-12,vegan,Vitamin B12,
+967,vitamin b-5,vegan,Vitamin B5,
+968,vitamin b12,vegan,Vitamin B12,
+969,vitamin b6,both,Vitamin B6,Can be either
+970,vitamin c,vegan,Vitamin C,
+971,vitamin d,both,Vitamin D,"From sheep wool, fish or lichen"
+972,vitamin d2,vegan,Vitamin D2,
+973,vitamin d3,both,Vitamin D3,"Usually from sheep wool, sometimes lichen"
+974,vitamin d3 (mengandung antioksidan tokoferol).,both,Vitamin D3 (with tocopherol antioxidant),"Usually from sheep wool, sometimes lichen"
+975,vitamin e,vegan,Vitamin E,
+976,vitamin e-alfa tokoferol,vegan,Vitamin E alpha-tocopherol,
+977,vitamin h,not_vegan,Vitamin H (biotin),Can be animal-derived
+978,warna,both,Colour,Can be carmine (insects)
+979,whey,not_vegan,Whey,From milk
+980,whey bubuk,not_vegan,Whey powder,From milk
+981,whey glukosa,not_vegan,Whey glucose,From milk
+982,wol,not_vegan,Wool,From sheep
+983,yoghurt bubuk (mengandung susu),not_vegan,Yogurt powder (contains milk),From milk
+984,yogurt,not_vegan,Yogurt,From milk
+985,yogurt bubuk,both,Yogurt powder,Usually from milk
+986,zat pembasah,not_vegan,Wetting agent,Can be animal-derived
+987,zeaxanthin,vegan,Zeaxanthin,
+988,zein,vegan,Zein,
